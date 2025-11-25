@@ -1,0 +1,1 @@
+/home/siddharth_pg/Documents/rust/vehicle-manager/target/debug/vehicle-manager: /home/siddharth_pg/Documents/rust/vehicle-manager/src/main.rs /home/siddharth_pg/Documents/rust/vehicle-manager/src/vehicle.rs
